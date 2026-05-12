@@ -1,11 +1,10 @@
 ---
-description: "AI-powered Go-To-Market strategy assistant that researches companies, analyzes competitors, and generates GTM playbooks"
+description: "Fork of Arindam200/awesome-ai-apps — AI-powered Go-To-Market strategy assistant that researches companies, analyzes competitors, and generates GTM playbooks."
 tags: ["gtm", "market-research", "strategy", "competitive-analysis"]
 authors:
-  - name: Simon
-repository:
-  type: github
-  url: https://github.com/Arindam200/awesome-ai-apps/tree/main/advance_ai_agents/smart_gtm_agent
+  - name: Simon Guerrier
+    account: simwar
+repository: github:Simwar/smart-gtm-agent
 capabilities:
   - "Company research and profiling"
   - "Competitive landscape analysis"
@@ -16,7 +15,7 @@ integrations:
   - "tavily"
 ---
 
-Smart GTM Agent is your AI-powered growth co-pilot. Give it a company URL and it produces structured market intelligence, go-to-market playbooks, and channel distribution strategies — all grounded in real web data via Tavily.
+Smart GTM Agent is your AI-powered growth co-pilot. Give it a company URL and it produces structured market intelligence, go-to-market playbooks, and channel distribution strategies — all grounded in real web data via Tavily. Based on the original [smart_gtm_agent](https://github.com/Arindam200/awesome-ai-apps/tree/main/advance_ai_agents/smart_gtm_agent) by Arindam200.
 
 ## Required API keys
 
