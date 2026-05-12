@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://astropods.ai/schema/package.json
+spec: package/v1
+name: "@postman/smart-gtm-agent"
+
+agent:
+  build:
+    context: .
+    dockerfile: Dockerfile
+
+models:
+  anthropic:
+    provider: anthropic
+
+inputs:
+  TAVILY_API_KEY:
+    name: TAVILY_API_KEY
+    datatype: string
+    secret: true
+    description: Tavily API key for website crawling and competitor research
+    display-as: short-text
+
+dev:
+  interfaces:
+    messaging:
+      adapters: [web]
